@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".CreateQuizActivity"> <!-- The ">" is now at the end -->
+
+    <!-- Save Quiz Button (at the very bottom) -->
+    <Button
+        android:id="@+id/button_save_quiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="Save Quiz" />
+
+    <!-- Add Question Button (placed right above the Save button) -->
+    <Button
+        android:id="@+id/button_add_question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/button_save_quiz"
+        android:layout_marginTop="8dp"
+        android:text="Add Question" />
+
+    <!-- Quiz Title (at the very top) -->
+    <EditText
+        android:id="@+id/edit_text_quiz_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:hint="Quiz Title"
+        android:inputType="textCapWords"
+        android:textSize="20sp" />
+
+    <!-- Questions Label (below the title) -->
+    <TextView
+        android:id="@+id/label_questions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/edit_text_quiz_title"
+        android:layout_marginTop="16dp"
+        android:text="Questions"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- ScrollView for Questions Container (takes all remaining space) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/label_questions"
+        android:layout_above="@id/button_add_question"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:id="@+id/container_questions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+</RelativeLayout>

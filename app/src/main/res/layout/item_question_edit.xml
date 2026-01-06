@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/border_outline">
+
+    <!-- THIS ID WAS MISSING -->
+    <EditText
+        android:id="@+id/edit_text_question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Question Text"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Answers (First one is correct)"
+        android:textSize="14sp" />
+
+    <!-- THESE IDs WERE MISSING -->
+    <EditText
+        android:id="@+id/edit_text_answer1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Correct Answer" />
+
+    <EditText
+        android:id="@+id/edit_text_answer2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Wrong Answer" />
+
+    <EditText
+        android:id="@+id/edit_text_answer3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Wrong Answer" />
+
+    <EditText
+        android:id="@+id/edit_text_answer4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Wrong Answer" />
+
+</LinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Item 1: Home Screen -->
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <!-- Item 2: Quizzes (from your original file) -->
+    <item
+        android:id="@+id/nav_quizzes"
+        android:icon="@drawable/ic_quiz"
+        android:title="Quizzes" />
+
+    <!-- Item 3: Notes (from your original file) -->
+    <item
+        android:id="@+id/nav_notes"
+        android:icon="@drawable/ic_note"
+        android:title="Notes" />
+
+    <!-- Item 4: Settings Screen -->
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="Settings" />
+
+</menu>
